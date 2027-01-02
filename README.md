@@ -1,6 +1,6 @@
 # CritterWatch
 
-**An AI camera that finds and names wildlife**
+**AIModel that finds and names wildlife**
 
 Wildlife cameras record everything that moves, by day and by night. Someone still has to look through the footage to find out which animals came by. CritterWatch aims to do that looking automatically: it finds the animals in a photo and tells you which ones they are.
 
